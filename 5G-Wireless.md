@@ -1,39 +1,39 @@
-Introduction-Ismail
-History and background- Joshua
-5G- Ruben
-5G and society (heath)- Lorenzo
-Conclusion- Isma
+* Introduction-Ismail
+* History and background- Joshua
+* 5G- Ruben
+* 5G and society (heath)- Lorenzo
+* Conclusion- Ismail
 
 
 # 5G Wireless Communication System
 
 # Index:
 
-## Abstract
+### Abstract
 
 ## Introduction
--Why are we studying 5G ?
--Why 5G is important
--Relation between 5G and the course
--What is 5G ( brief definition )
--History of this technology
+* Why are we studying 5G?
+* Why 5G is important
+* Relation between 5G and the course
+* What is 5G ( brief definition )
+* History of this technology
 
 ### Methodology :
--History of 5G
--5G
--5th Generation Systems
--3 keys of the 5G
--5G Technologies
--Benefits of 5G
+* History of 5G
+* 5G
+* 5th Generation Systems
+* 3 keys of the 5G
+* 5G Technologies
+* Benefits of 5G
 
 ### Evolution and Society Impact :
--Companies that already adopted 5G
--How fast 5G is
--Evolution of the society
--Impact of 5G
--Impact on the economy
--Impact on the healthcare system
--Consequences of 5G
+* Companies that already adopted 5G
+* How fast 5G is
+* Evolution of the society
+* Impact of 5G
+* Impact on the economy
+* Impact on the healthcare system
+* Consequences of 5G
 
 ### References
 
