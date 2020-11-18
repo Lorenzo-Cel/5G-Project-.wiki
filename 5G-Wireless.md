@@ -18,7 +18,7 @@ Conclusion- Isma
 -What is 5G ( brief definition )
 -History of this technology
 
-## Methodology :
+### Methodology :
 -History of 5G
 -5G
 -5th Generation Systems
@@ -26,7 +26,7 @@ Conclusion- Isma
 -5G Technologies
 -Benefits of 5G
 
-## Evolution and Society Impact :
+### Evolution and Society Impact :
 -Companies that already adopted 5G
 -How fast 5G is
 -Evolution of the society
@@ -35,13 +35,7 @@ Conclusion- Isma
 -Impact on the healthcare system
 -Consequences of 5G
 
-## Results
-
-## Conclusion
-
-## Future Work
-
-## References
+### References
 
 5G. (2020, November 06). Retrieved November 13, 2020, from www.en.wikipedia.org/wiki/5G
 
@@ -61,21 +55,21 @@ Villas-Boas, Antonio. “Apple Just Unveiled Its First 5G-Enabled IPhones. Here'
 
 ## Introduction
 
-## Why are we studying 5G ?
+### Why are we studying 5G ?
 The fact that we are studying 5G is because it’s a service that we’ve been waiting for since December 4, 2009, after the launching of 4G, the telecommunication companies were hyped about 5G and what benefit it’ll bring to the world with the fastest connection from the previous generations.
 
-## Why 5G is important
+### Why 5G is important
 At the moment 5G is the fastest connection technology available, it allows people to connect and have the capacity to support millions of user devices connected at the same time but it’s not available all over the world, it was only launched in the US, Europe, few countries in Asia and Africa
 
 
-## Relation between 5G and the course
+### Relation between 5G and the course
 Since it's a computer information system, we need to know the latest information about technology to stay up to date with all the information so that’s why we chose this subject because it’s a trend that just got on nowadays.
 
-## What is 5G ( brief definition )
+### What is 5G ( brief definition )
 
 5G is the fifth generation of phone services, it’s a network or a wireless standard that came after the 1G,2G,3G, and 4G, this network is meant to connect everyone and everything together it may be a Smartphone, computers or machines with a higher rate of connection.
 
-## History of this technology
+### History of this technology
 1st Generation (1G): The story of this technology started 40 years ago precisely in 1980, the first generation was made for radios and Walkie talkies but it came with a benefit, instead of point to endpoint communication it allowed communication to all people all around the world using cell towers and base stations. The only services offered by the first generation was voice calls, the internet was not a thing yet back in 1980.
 
 2nd Generation Network or 2G came around 1990, precisely 10 years after the first generation, and it represented a transition from analog transmission to the digital transmission of the voice. The quality of the audio was improved in the second generation because it was able to do correction of the bits, the International Telecommunications Union (ITU) appeared and organized and agreed on radio frequencies that telecommunication companies should use, another feature brought by 2G is to be able to send data over the airwaves and this when Mobile data was introduced into mobile devices and give people access to the internet (Mobile data was invented in 1996 - 6 years after), and one of the last features that 2G brought  was texting.
