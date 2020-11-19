@@ -7,6 +7,8 @@
 
 # 5G Wireless Communication System
 
+![Image 1](https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/08Techfix-illo-jumbo.gif)
+
 # Index:
 
 ### Abstract
