@@ -53,7 +53,6 @@ Nordrum, Amy. “Everything You Need to Know About 5G.” IEEE Spectrum January 
 
 Villas-Boas, Antonio. “Apple Just Unveiled Its First 5G-Enabled IPhones. Here's What 5G Is, How You Can Get It, and How Fast It Is.” Business Insider, Business Insider, 13 Oct. 2020, www.businessinsider.com/what-is-5g-how-fast-is-it-and-when-is-it-coming-2019-1. 
 
-![image 4](https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/unnamed%20(2).png)
 
 ## Introduction
 
@@ -81,11 +80,13 @@ Since it's a computer information system, we need to know the latest information
 
 4G or fourth generation appeared December 14 , 2009  and launched by teliasonera , it regrouped all the features of previous generations and offered  a high speed quality who reached 10 times more than 3G connection could reach  and made computer and tablets much comparable to laptops and computers  by giving a developed multimedia and a better connection for gaming. Symbol of 4G was LTE and in the last years we could’ve seen the appearance of LTE+ or what is also called LTE advanced.
 
-![image 3](https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/unnamed%20(1).png)
+
 
 ## Methodology
 
 5G is the fifth generation of wireless data networks, the upgrade of the 4G network. 5G is expected to change how people work and live in the future. Countries are already fighting and competing to be the first in having this new technology as soon as possible because of all the benefits that it comes with not only for users but for businesses. 5G uses new radio technology and radio frequencies in a band known as sub 6 from 600 megahertz to 6 gigahertz, which is also used by 4G. 5G will use radio frequencies from 24 gigahertz to 86 gigahertz. 
+
+![image 3](https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/unnamed%20(1).png)
 
 3 key abilities of the 5G:
 1.       High Bandwidth: 4G only carries up to 200 megabits per second of data and 5G can handle up to 1 gigabit or more a second
@@ -113,6 +114,9 @@ The last company will be Verizon: Verizon started a 5G home network which was ve
 ### How fast is 5G
 
 In a recent study the first half of the year, the average for  AT&T 5G speeds was 46 Mbps, only a little faster than 4G LTE speed of 43 Mbps. At T-Mobile, speeds increased more as a percentage, but its average 5G speed of 25 Mbps still can’t even compete 5G networks are 10 times faster than 4G LTE, according to the wireless industry. Which means for us we can quickly upload photos and download movies and shows, without glitches and lagging to occur, among other things. 5G is used to bring faster internet services directly into your home. 5G is fast enough that it could be an alternative to cables for transmitting different types of data. It's also suited for new and experimental innovations, such as providing a continuous stream of speed-sensitive data that's required for many self-driving-car systems that are being tested as of right now.
+
+![image 4](https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/unnamed%20(2).png)
+
 
 ### Evolution of society
 
