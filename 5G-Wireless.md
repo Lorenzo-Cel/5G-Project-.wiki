@@ -53,7 +53,7 @@ Nordrum, Amy. “Everything You Need to Know About 5G.” IEEE Spectrum January 
 
 Villas-Boas, Antonio. “Apple Just Unveiled Its First 5G-Enabled IPhones. Here's What 5G Is, How You Can Get It, and How Fast It Is.” Business Insider, Business Insider, 13 Oct. 2020, www.businessinsider.com/what-is-5g-how-fast-is-it-and-when-is-it-coming-2019-1. 
 
-
+![image 2]( https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/pasted%20image%200.png)
 
 ## Introduction
 
@@ -81,6 +81,7 @@ Since it's a computer information system, we need to know the latest information
 
 4G or fourth generation appeared December 14 , 2009  and launched by teliasonera , it regrouped all the features of previous generations and offered  a high speed quality who reached 10 times more than 3G connection could reach  and made computer and tablets much comparable to laptops and computers  by giving a developed multimedia and a better connection for gaming. Symbol of 4G was LTE and in the last years we could’ve seen the appearance of LTE+ or what is also called LTE advanced.
 
+![image 3](https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/unnamed%20(1).png)
 
 ## Methodology
 
@@ -100,6 +101,8 @@ We always dream about our computers or devices being the fastest and the safest.
 Companies that already adopted 5G
 
 First starting with T-Mobile: T-mobile had a trial run in New York, Los Angeles, Dallas and Las Vegas in 2019, the only type of mobile who was able to have 5G was Samsung Galaxy S10 5G, then in 2020 T-mobile partnered with regional carriers  as sprint  so they can expand their 5G network reaching all the 50 states. Second company will be Sprint: Sprint had a trial run in May 2019, in Chicago, Atlanta, Dallas, Kansas City,  After their merge with T-mobile  in 2020, they improved their 5G quality and now sprint customers all over the states have a faster and reliable  5G data reception. Third company will be AT&T : AT&T didn’t invest in the 5G as the other companies did , and their investment was one of the most limited. They only offered 5G as a hotspot possibility when you buy the Netgear nighthawk. So AT&T was criticized for their non-interest on the 5G Technology. The last company will be Verizon: Verizon started a 5G home network which was very different from the other companies. Verizon was the first carrier to go global with the new 5G network. Throughout this process they managed to get their data speeds up to 1.4 Gbps which was a huge jump from their original 4G data they had. The only flaw is they couldn't get their speeds in little towns or areas with less population than average cities.
+ 
+![image 4](https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/unnamed%20(2).png)
 
 ### How fast is 5G
 
@@ -137,6 +140,7 @@ In this project we learned a lot of new information about the development of thi
 ## Future Work
 
 Keep in touch and see the different countries that will adopt the 5G technology in the future.
+![image 5](https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/unnamed.png)
 
 ## References
 
