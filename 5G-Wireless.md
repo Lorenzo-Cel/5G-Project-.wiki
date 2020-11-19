@@ -71,6 +71,8 @@ Since it's a computer information system, we need to know the latest information
 5G is the fifth generation of phone services, it’s a network or a wireless standard that came after the 1G,2G,3G, and 4G, this network is meant to connect everyone and everything together it may be a Smartphone, computers or machines with a higher rate of connection.
 
 ### History of this technology
+![image 5](https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/unnamed.png)
+
 1st Generation (1G): The story of this technology started 40 years ago precisely in 1980, the first generation was made for radios and Walkie talkies but it came with a benefit, instead of point to endpoint communication it allowed communication to all people all around the world using cell towers and base stations. The only services offered by the first generation was voice calls, the internet was not a thing yet back in 1980.
 
 2nd Generation Network or 2G came around 1990, precisely 10 years after the first generation, and it represented a transition from analog transmission to the digital transmission of the voice. The quality of the audio was improved in the second generation because it was able to do correction of the bits, the International Telecommunications Union (ITU) appeared and organized and agreed on radio frequencies that telecommunication companies should use, another feature brought by 2G is to be able to send data over the airwaves and this when Mobile data was introduced into mobile devices and give people access to the internet (Mobile data was invented in 1996 - 6 years after), and one of the last features that 2G brought  was texting.
@@ -150,7 +152,6 @@ In this project we learned a lot of new information about the development of thi
 ## Future Work
 
 Keep in touch and see the different countries that will adopt the 5G technology in the future.
-![image 5](https://github.com/Lorenzo-Cel/5G-Project-/blob/master/5G/Documentation/unnamed.png)
 
 ## References
 
